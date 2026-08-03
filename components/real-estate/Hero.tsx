@@ -42,16 +42,18 @@ export default function Hero() {
 
   return (
     <section className="relative pt-0">
-      <div className="relative h-[92vh] min-h-[640px] overflow-hidden">
-        <Image
-          src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2400&q=90"
-          alt="Luxury villa exterior at golden hour"
-          fill
-          priority
-          className="object-cover object-center scale-105"
-        />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/25 to-[#FAF9F6]" />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/10 to-black/30" />
+      <div className="relative h-[92vh] min-h-[640px]">
+        <div className="absolute inset-0 overflow-hidden">
+          <Image
+            src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2400&q=90"
+            alt="Luxury villa exterior at golden hour"
+            fill
+            priority
+            className="object-cover object-center scale-105"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/25 to-[#FAF9F6]" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/10 to-black/30" />
+        </div>
 
         <div className="relative h-full max-w-7xl mx-auto px-6 lg:px-10 flex flex-col justify-center pb-24">
           <motion.p
